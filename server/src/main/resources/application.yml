@@ -1,0 +1,33 @@
+startrail:
+  sync:
+    enabled: ${SYNC_ENABLED:false}
+spring:
+  config:
+    import:
+      - optional:file:./server/.local/database.properties
+      - optional:file:./.local/database.properties
+  application:
+    name: startrail
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://127.0.0.1:55438/startrail}
+    username: ${DB_USER:orbit}
+    password: ${DB_PASSWORD:}
+  session:
+    jdbc:
+      initialize-schema: never
+  flyway:
+    enabled: false
+mybatis-plus:
+  # Catalog writes use JdbcTemplate, which cannot invalidate MyBatis session entries.
+  configuration:
+    local-cache-scope: STATEMENT
+  global-config:
+    banner: false
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+server:
+  address: ${API_BIND:127.0.0.1}
+  port: ${API_PORT:18080}

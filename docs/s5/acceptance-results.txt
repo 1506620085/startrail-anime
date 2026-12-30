@@ -1,0 +1,61 @@
+S3-S5 2026-12-21 NAS isolation
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.614 s -- in app.startrail.ApiTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.764 s -- in app.startrail.catalog.BangumiClientTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in app.startrail.catalog.ImportTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in app.startrail.FoundationTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.757 s -- in app.startrail.IdentityTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.571 s -- in app.startrail.library.ProgressTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.804 s -- in app.startrail.media.PosterAcceptanceTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.380 s -- in app.startrail.StorageTest
+2026-12-21T15:42:26.543+08:00  INFO 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 9 completed
+2026-12-21T15:42:26.590+08:00  INFO 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 10 completed
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.472 s -- in app.startrail.sync.ArchiveAcceptanceTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.217 s -- in app.startrail.sync.ArchiveFilesTest
+2026-12-21T15:42:28.414+08:00  INFO 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 1 completed
+2026-12-21T15:42:29.103+08:00  WARN 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 3 attempt 1 RETRY (UncategorizedSQLException)
+2026-12-21T15:42:29.694+08:00  WARN 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 3 attempt 2 RETRY (UncategorizedSQLException)
+2026-12-21T15:42:30.090+08:00  INFO 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 3 completed
+2026-12-21T15:42:30.567+08:00  WARN 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 4 attempt 1 FAILED (ARCHIVE_QUALITY)
+2026-12-21T15:42:31.063+08:00  WARN 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 8 attempt 1 FAILED (SCHEMA_CHANGE)
+2026-12-21T15:42:31.080+08:00  WARN 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync attention required {failed=2, backlog=6, stale=false}
+2026-12-21T15:42:31.147+08:00  INFO 39716 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 18 completed
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.354 s -- in app.startrail.sync.DeltaTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.174 s -- in app.startrail.WorkerTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+schedule completed 2026-12-21T07:36:14.738802300Z
+schedule completed 2026-12-21T07:37:14.740572200Z
+Catalog 328609 孤独摇滚！ 12
+Catalog 405785 摇曳露营△ 第三季 12
+Catalog 1606 凉宫春日的忧郁 2009 28
+Catalog 253 星际牛仔 26
+Catalog 277627 非枪人生 12
+Catalog 236 超时空要塞Frontier 25
+Catalog 975 航海王 1155
+Catalog 1428 钢之炼金术师 FULLMETAL ALCHEMIST 64
+mobile progress PASS /subject/15659
+mobile progress PASS /
+mobile progress PASS /library
+relations, favorite, review CRUD and lost response retry PASS
+Mailpit registration, login return, two accounts, two tabs, mobile reset and logout PASS
+100 results, 8 visible, 8 after scroll, 0 repeated on return PASS
+.local/arch.log
+2026-12-21T15:25:14.985+08:00  INFO 28436 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 1 completed
+2026-12-21T15:27:21.859+08:00  INFO 28436 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 2 completed
+[{id=4460f3e7-de5a-4931-a289-16754b9f25ba, state=PUBLISHED, sha256=3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65, parser_version=1, started_at=2026-12-21 15:24:32.584611, completed_at=2026-12-21 15:25:14.378003, downloaded=0, report={"new": 29207, "total": 29207, "updated": 0, "needsReview": 0, "missingNames": 0, "statsWritten": 29207, "missingFlagged": 0, "episodesWritten": 349495, "missingEpisodes": 0, "missingRelations": 0, "relationsWritten": 29774, "restrictedHidden": 0, "unchangedOrPinned": 0}, member=subject, input_count=722714, filtered=693507, selected=29207, duplicates=0, missing_date=5080, invalid_date=0, bytes=1039286702}, {id=4460f3e7-de5a-4931-a289-16754b9f25ba, state=PUBLISHED, sha256=3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65, parser_version=1, started_at=2026-12-21 15:24:32.584611, completed_at=2026-12-21 15:25:14.378003, downloaded=0, report={"new": 29207, "total": 29207, "updated": 0, "needsReview": 0, "missingNames": 0, "statsWritten": 29207, "missingFlagged": 0, "episodesWritten": 349495, "missingEpisodes": 0, "missingRelations": 0, "relationsWritten": 29774, "restrictedHidden": 0, "unchangedOrPinned": 0}, member=episode, input_count=1742337, filtered=1392842, selected=349495, duplicates=0, missing_date=163592, invalid_date=3602, bytes=348499195}, {id=4460f3e7-de5a-4931-a289-16754b9f25ba, state=PUBLISHED, sha256=3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65, parser_version=1, started_at=2026-12-21 15:24:32.584611, completed_at=2026-12-21 15:25:14.378003, downloaded=0, report={"new": 29207, "total": 29207, "updated": 0, "needsReview": 0, "missingNames": 0, "statsWritten": 29207, "missingFlagged": 0, "episodesWritten": 349495, "missingEpisodes": 0, "missingRelations": 0, "relationsWritten": 29774, "restrictedHidden": 0, "unchangedOrPinned": 0}, member=subject-relations, input_count=959928, filtered=930154, selected=29774, duplicates=0, missing_date=0, invalid_date=0, bytes=76881811}]
+.local/archb.log
+2026-12-21T15:28:41.392+08:00  INFO 27412 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 1 completed
+2026-12-21T15:28:43.401+08:00  INFO 27412 --- [startrail] [           main] app.startrail.sync.SyncQueue             : Sync ARCHIVE job 2 completed
+[{id=c18867c2-81fc-4472-b52a-2dc8f02d1788, state=PUBLISHED, sha256=3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65, parser_version=1, started_at=2026-12-21 15:27:59.075622, completed_at=2026-12-21 15:28:40.792706, downloaded=0, report={"new": 29207, "total": 29207, "updated": 0, "needsReview": 0, "missingNames": 0, "statsWritten": 29207, "missingFlagged": 0, "episodesWritten": 349495, "missingEpisodes": 0, "missingRelations": 0, "relationsWritten": 29774, "restrictedHidden": 0, "unchangedOrPinned": 0}, member=subject, input_count=722714, filtered=693507, selected=29207, duplicates=0, missing_date=5080, invalid_date=0, bytes=1039286702}, {id=c18867c2-81fc-4472-b52a-2dc8f02d1788, state=PUBLISHED, sha256=3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65, parser_version=1, started_at=2026-12-21 15:27:59.075622, completed_at=2026-12-21 15:28:40.792706, downloaded=0, report={"new": 29207, "total": 29207, "updated": 0, "needsReview": 0, "missingNames": 0, "statsWritten": 29207, "missingFlagged": 0, "episodesWritten": 349495, "missingEpisodes": 0, "missingRelations": 0, "relationsWritten": 29774, "restrictedHidden": 0, "unchangedOrPinned": 0}, member=episode, input_count=1742337, filtered=1392842, selected=349495, duplicates=0, missing_date=163592, invalid_date=3602, bytes=348499195}, {id=c18867c2-81fc-4472-b52a-2dc8f02d1788, state=PUBLISHED, sha256=3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65, parser_version=1, started_at=2026-12-21 15:27:59.075622, completed_at=2026-12-21 15:28:40.792706, downloaded=0, report={"new": 29207, "total": 29207, "updated": 0, "needsReview": 0, "missingNames": 0, "statsWritten": 29207, "missingFlagged": 0, "episodesWritten": 349495, "missingEpisodes": 0, "missingRelations": 0, "relationsWritten": 29774, "restrictedHidden": 0, "unchangedOrPinned": 0}, member=subject-relations, input_count=959928, filtered=930154, selected=29774, duplicates=0, missing_date=0, invalid_date=0, bytes=76881811}]
+.local/offline345.png 12F59466E575D29B5F7BCAEC84F7D87A09C27E8C6AD63D787DDD90E9062D5178
+.local/345restart.png 12F59466E575D29B5F7BCAEC84F7D87A09C27E8C6AD63D787DDD90E9062D5178
+2026-12-21 live proxy retest
+Bangumi lookup 328609 孤独摇滚！ new
+Import PASS 1 12 episodes
+30 poster reads PASS 5ac87f57dbd5eea3803b58dced24fd27a5f976e09607b615bc6dbf6e19b541a5
+Online keyword search with local mapping PASS
+Archive manifest dump-2026-12-15.210342Z.zip bytes=474050298
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+.local/live-before.jpg 5AC87F57DBD5EEA3803B58DCED24FD27A5F976E09607B615BC6DBF6E19B541A5
+.local/live-after.jpg 5AC87F57DBD5EEA3803B58DCED24FD27A5F976E09607B615BC6DBF6E19B541A5

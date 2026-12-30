@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-18",
+  "search": [
+    {
+      "id": 253,
+      "type": 2,
+      "name_cn": "星际牛仔",
+      "date": "1998-10-23",
+      "eps": 26,
+      "total_episodes": 26
+    },
+    {
+      "id": 860,
+      "type": 2,
+      "name_cn": "星际牛仔 天国之扉",
+      "date": "2001-09-01",
+      "eps": 1,
+      "total_episodes": 1
+    },
+    {
+      "id": 146215,
+      "type": 2,
+      "name_cn": "",
+      "date": null,
+      "eps": 52,
+      "total_episodes": 52
+    }
+  ],
+  "finished": {
+    "id": 253,
+    "type": 2,
+    "name_cn": "星际牛仔",
+    "date": "1998-10-23",
+    "eps": 26,
+    "total_episodes": 31
+  },
+  "episodes": [
+    {
+      "id": 519,
+      "sort": 1,
+      "type": 0,
+      "airdate": "1998-10-23"
+    },
+    {
+      "id": 7027,
+      "sort": 2,
+      "type": 0,
+      "airdate": "1998-04-03"
+    },
+    {
+      "id": 7028,
+      "sort": 3,
+      "type": 0,
+      "airdate": "1998-04-10"
+    },
+    {
+      "id": 7029,
+      "sort": 4,
+      "type": 0,
+      "airdate": "1998-11-13"
+    },
+    {
+      "id": 7030,
+      "sort": 5,
+      "type": 0,
+      "airdate": "1998-11-20"
+    },
+    {
+      "id": 7031,
+      "sort": 6,
+      "type": 0,
+      "airdate": "1998-11-27"
+    },
+    {
+      "id": 7032,
+      "sort": 7,
+      "type": 0,
+      "airdate": "1998-04-17"
+    },
+    {
+      "id": 7033,
+      "sort": 8,
+      "type": 0,
+      "airdate": "1998-04-24"
+    },
+    {
+      "id": 7034,
+      "sort": 9,
+      "type": 0,
+      "airdate": "1998-05-01"
+    },
+    {
+      "id": 7035,
+      "sort": 10,
+      "type": 0,
+      "airdate": "1998-05-08"
+    },
+    {
+      "id": 7036,
+      "sort": 11,
+      "type": 0,
+      "airdate": "1998-05-15"
+    },
+    {
+      "id": 7037,
+      "sort": 12,
+      "type": 0,
+      "airdate": "1998-05-22"
+    },
+    {
+      "id": 7038,
+      "sort": 13,
+      "type": 0,
+      "airdate": "1998-05-29"
+    },
+    {
+      "id": 7039,
+      "sort": 14,
+      "type": 0,
+      "airdate": "1998-06-05"
+    },
+    {
+      "id": 7040,
+      "sort": 15,
+      "type": 0,
+      "airdate": "1998-06-12"
+    },
+    {
+      "id": 7041,
+      "sort": 16,
+      "type": 0,
+      "airdate": "1999-02-12"
+    },
+    {
+      "id": 7042,
+      "sort": 17,
+      "type": 0,
+      "airdate": "1999-02-19"
+    },
+    {
+      "id": 7043,
+      "sort": 18,
+      "type": 0,
+      "airdate": "1999-02-26"
+    },
+    {
+      "id": 7044,
+      "sort": 19,
+      "type": 0,
+      "airdate": "1999-03-05"
+    },
+    {
+      "id": 7045,
+      "sort": 20,
+      "type": 0,
+      "airdate": "1999-03-12"
+    },
+    {
+      "id": 7046,
+      "sort": 21,
+      "type": 0,
+      "airdate": "1999-03-19"
+    },
+    {
+      "id": 7047,
+      "sort": 22,
+      "type": 0,
+      "airdate": "1999-03-26"
+    },
+    {
+      "id": 7048,
+      "sort": 23,
+      "type": 0,
+      "airdate": "1999-04-02"
+    },
+    {
+      "id": 7049,
+      "sort": 24,
+      "type": 0,
+      "airdate": "1999-04-09"
+    },
+    {
+      "id": 7050,
+      "sort": 25,
+      "type": 0,
+      "airdate": "1999-04-16"
+    },
+    {
+      "id": 7051,
+      "sort": 26,
+      "type": 0,
+      "airdate": "1999-04-23"
+    }
+  ],
+  "longSeries": {
+    "total": 1155,
+    "ids": [
+      1907,
+      1908
+    ]
+  },
+  "quarter": [
+    {
+      "id": 312309,
+      "type": 2,
+      "name_cn": "雪中悍刀行",
+      "date": "2026-12-17",
+      "eps": 30,
+      "total_episodes": 30
+    },
+    {
+      "id": 349497,
+      "type": 2,
+      "name_cn": "荒野丛林",
+      "date": "2026-10-23",
+      "eps": 1,
+      "total_episodes": 1
+    },
+    {
+      "id": 363612,
+      "type": 2,
+      "name_cn": "沙盒",
+      "date": "2026-12-01",
+      "eps": 0,
+      "total_episodes": 0
+    },
+    {
+      "id": 390200,
+      "type": 2,
+      "name_cn": "列女战纪：女娲石记",
+      "date": "2026-10-05",
+      "eps": 0,
+      "total_episodes": 0
+    },
+    {
+      "id": 433671,
+      "type": 2,
+      "name_cn": "电子游戏守护队",
+      "date": "2026-10-14",
+      "eps": 1,
+      "total_episodes": 1
+    },
+    {
+      "id": 449346,
+      "type": 2,
+      "name_cn": "大理寺日志 第三季",
+      "date": "2026-10-15",
+      "eps": 16,
+      "total_episodes": 16
+    },
+    {
+      "id": 449352,
+      "type": 2,
+      "name_cn": "星门",
+      "date": "2026-12-31",
+      "eps": 26,
+      "total_episodes": 26
+    },
+    {
+      "id": 456404,
+      "type": 2,
+      "name_cn": "地下城与小猫",
+      "date": "2026-12-01",
+      "eps": 12,
+      "total_episodes": 12
+    },
+    {
+      "id": 461585,
+      "type": 2,
+      "name_cn": "第一序列 第二季",
+      "date": "2026-12-17",
+      "eps": 26,
+      "total_episodes": 26
+    },
+    {
+      "id": 473417,
+      "type": 2,
+      "name_cn": "永远的大和号 REBEL3199 第七章 虹色的轮回",
+      "date": "2026-10-30",
+      "eps": 4,
+      "total_episodes": 4
+    }
+  ],
+  "upcoming": {
+    "id": 334271,
+    "type": 2,
+    "name_cn": "处男与处女",
+    "date": "2027-03-19",
+    "eps": 0,
+    "total_episodes": 0
+  },
+  "airing": {
+    "first": "2026-12-17",
+    "last": "2027-06-17",
+    "id": 312309
+  }
+}

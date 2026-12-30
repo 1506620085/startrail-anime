@@ -1,0 +1,67 @@
+# Container-only defaults. Never package a developer's connection settings.
+spring:
+  application:
+    name: startrail
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  session:
+    jdbc:
+      initialize-schema: never
+  flyway:
+    enabled: false
+mybatis-plus:
+  configuration:
+    local-cache-scope: STATEMENT
+  global-config:
+    banner: false
+startrail:
+  sync:
+    enabled: ${SYNC_ENABLED:false}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+server:
+  address: 0.0.0.0
+  port: 18080
+  forward-headers-strategy: framework
+---
+spring:
+  config:
+    activate:
+      on-profile: api
+  flyway:
+    enabled: true
+  mail:
+    host: ${SMTP_HOST}
+    port: ${SMTP_PORT}
+    username: ${SMTP_USERNAME}
+    password: ${SMTP_PASSWORD}
+    properties:
+      mail.smtp.ssl.enable: ${SMTP_SSL}
+      mail.smtp.ssl.checkserveridentity: true
+      mail.smtp.auth: ${SMTP_AUTH}
+      mail.smtp.starttls.enable: ${SMTP_STARTTLS}
+      mail.smtp.starttls.required: ${SMTP_STARTTLS}
+      mail.smtp.connectiontimeout: 10000
+      mail.smtp.timeout: 10000
+      mail.smtp.writetimeout: 10000
+startrail:
+  public-url: ${PUBLIC_URL}
+  secure-cookie: ${SECURE_COOKIE:true}
+  mail-from: ${MAIL_FROM}
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+---
+spring:
+  config:
+    activate:
+      on-profile: worker
+  main:
+    web-application-type: none

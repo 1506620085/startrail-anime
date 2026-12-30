@@ -1,0 +1,6 @@
+sha256=3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65
+subject bytes=1039286702 rows=722714 selected=29207 crc=ok
+episode bytes=348499195 rows=1742337 selected=344038 crc=ok
+subject-relations bytes=76881811 rows=959928 selected=29774 crc=ok
+elapsed=7.16s maxHeap=201326592
+peakWorkingSetBytes=244985856

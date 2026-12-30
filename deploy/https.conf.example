@@ -1,0 +1,5 @@
+listen 8443 ssl;
+ssl_certificate /etc/startrail/tls/fullchain.pem;
+ssl_certificate_key /etc/startrail/tls/privkey.pem;
+ssl_protocols TLSv1.2 TLSv1.3;
+ssl_session_cache shared:TLS:5m;

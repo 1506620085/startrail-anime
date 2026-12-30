@@ -1,0 +1,101 @@
+name: ${PROJECT_NAME:-startrail}
+x-common: &common
+  restart: unless-stopped
+  init: true
+  read_only: true
+  security_opt: [no-new-privileges:true]
+  cap_drop: [ALL]
+  logging:
+    driver: json-file
+    options:
+      max-size: "10m"
+      max-file: "3"
+  tmpfs:
+    - /tmp:rw,nosuid,nodev,size=128m,mode=1777
+x-server: &server
+  <<: *common
+  image: startrail-server:${SERVER_VERSION:?Set SERVER_VERSION}
+  pull_policy: never
+  healthcheck:
+    test: ["CMD","bash","/app/health.sh"]
+    interval: 15s
+    timeout: 6s
+    retries: 4
+    start_period: 60s
+    start_interval: 5s
+x-env: &env
+  TZ: Asia/Shanghai
+  DB_URL: ${DB_URL:?Set JDBC URL}
+  SYNC_ENABLED: ${SYNC_ENABLED:-false}
+  LIVE_SYNC_ENABLED: ${LIVE_SYNC_ENABLED:-true}
+  STARTRAIL_HTTP_PROXY: ${STARTRAIL_HTTP_PROXY:-}
+  BANGUMI_USER_AGENT: ${BANGUMI_USER_AGENT:?Set application contact}
+  JAVA_TOOL_OPTIONS: "-XX:MaxRAMPercentage=60 -XX:+ExitOnOutOfMemoryError -Djava.awt.headless=true -Duser.timezone=Asia/Shanghai"
+services:
+  api:
+    <<: *server
+    mem_limit: ${API_MEMORY:-1g}
+    cpus: "${API_CPUS:-1.5}"
+    stop_grace_period: 45s
+    environment:
+      <<: *env
+      SPRING_PROFILES_ACTIVE: api
+      DB_USER: ${DB_USER:?Set API database user}
+      DB_PASSWORD: ${DB_PASSWORD:?Set API database password}
+      PUBLIC_URL: ${PUBLIC_URL:?Set site URL}
+      SECURE_COOKIE: ${SECURE_COOKIE:-true}
+      SMTP_HOST: ${SMTP_HOST:?Set SMTP host}
+      SMTP_PORT: ${SMTP_PORT:-465}
+      SMTP_AUTH: ${SMTP_AUTH:-true}
+      SMTP_SSL: ${SMTP_SSL:-true}
+      SMTP_STARTTLS: ${SMTP_STARTTLS:-false}
+      SMTP_USERNAME: ${SMTP_USERNAME:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      MAIL_FROM: ${MAIL_FROM:?Set sender}
+      S3_ENDPOINT: ${S3_ENDPOINT:-}
+      S3_REGION: ${S3_REGION:-us-east-1}
+      S3_BUCKET: ${S3_BUCKET:-startrail-media}
+      S3_ACCESS_KEY: ${S3_ACCESS_KEY:-}
+      S3_SECRET_KEY: ${S3_SECRET_KEY:-}
+      POSTER_ORIGIN_ENABLED: ${POSTER_ORIGIN_ENABLED:-false}
+      POSTER_ADMIN_ID: ${POSTER_ADMIN_ID:-}
+  worker:
+    <<: *server
+    depends_on:
+      api: {condition: service_healthy}
+    mem_limit: ${WORKER_MEMORY:-1536m}
+    cpus: "${WORKER_CPUS:-1}"
+    stop_grace_period: 90s
+    environment:
+      <<: *env
+      SPRING_PROFILES_ACTIVE: worker
+      DB_USER: ${WORKER_DB_USER:?Set worker database user}
+      DB_PASSWORD: ${WORKER_DB_PASSWORD:?Set worker database password}
+      WORKER_HEARTBEAT_FILE: /tmp/worker.heartbeat
+      LIVE_AUTO_ENABLED: ${LIVE_AUTO_ENABLED:-true}
+      ARCHIVE_AUTO_ENABLED: ${ARCHIVE_AUTO_ENABLED:-false}
+      ARCHIVE_MONTHLY: ${ARCHIVE_MONTHLY:-true}
+      ARCHIVE_DIRECTORY: /archive
+    volumes:
+      - archive:/archive
+  web:
+    <<: *common
+    image: startrail-web:${WEB_VERSION:?Set WEB_VERSION}
+    pull_policy: never
+    depends_on:
+      api: {condition: service_healthy}
+    mem_limit: ${WEB_MEMORY:-128m}
+    cpus: "${WEB_CPUS:-0.5}"
+    ports:
+      - "${WEB_BIND:-127.0.0.1}:${WEB_PORT:-18088}:${WEB_TARGET:-8080}"
+    volumes:
+      - ./tls:/etc/startrail/tls:ro
+    healthcheck:
+      test: ["CMD","wget","-q","-O","/dev/null","http://127.0.0.1:8080/healthz"]
+      interval: 15s
+      start_period: 10s
+      start_interval: 3s
+      timeout: 4s
+      retries: 3
+volumes:
+  archive: {}

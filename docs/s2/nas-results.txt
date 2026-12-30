@@ -1,0 +1,20 @@
+Startrail S1/S2 | 2026-12-21 | NAS isolation
+2026-12-21T14:41:58.764+08:00  INFO 33700 --- [startrail] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 7 migrations to schema "public", now at version v7 (execution time 00:00.609s)
+2026-12-21T14:47:55.977+08:00  INFO 32004 --- [startrail] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.738 s -- in app.startrail.ApiTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in app.startrail.FoundationTest
+2026-12-21T14:47:59.946+08:00  INFO 32004 --- [startrail] [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-21T14:48:02.855+08:00  INFO 32004 --- [startrail] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "s2_upgrade_8ad8a789fc4e41c18214985345a1eb12", now at version v1 (execution time 00:00.050s)
+2026-12-21T14:48:03.733+08:00  INFO 32004 --- [startrail] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "s2_upgrade_8ad8a789fc4e41c18214985345a1eb12", now at version v7 (execution time 00:00.541s)
+2026-12-21T14:48:03.828+08:00  INFO 32004 --- [startrail] [           main] o.f.core.internal.command.DbMigrate      : Schema "s2_upgrade_8ad8a789fc4e41c18214985345a1eb12" is up to date. No migration necessary.
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.053 s -- in app.startrail.IdentityTest
+storage sha256=1a83cf88d033b4b58b32362090876b007488324df613ac5154fadccd789a277e
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.972 s -- in app.startrail.StorageTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.373 s -- in app.startrail.WorkerTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+S1_READ_ONLY=true
+storage sha256=1a83cf88d033b4b58b32362090876b007488324df613ac5154fadccd789a277e
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.049 s -- in app.startrail.StorageTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
