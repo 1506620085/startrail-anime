@@ -30,7 +30,7 @@ label,.search-box{margin-left:auto;width:min(29vw,370px);color:#9493a9}
 label:focus-within,.search-box:focus-within,input:focus-visible,textarea:focus{border-color:var(--accent)}
 input{width:100%;font-size:14px;color:white}
 kbd{border:1px solid #40404e;padding:0 7px;border-radius:5px;font-size:13px}
-.art{aspect-ratio:3/4;background:url(./covers.png) 0 0/400% 300%;border-radius:14px;position:relative;overflow:hidden}
+
 .avatar{width:38px;aspect-ratio:1;background-size:400% 400%;background-position-y:4%!important;border-radius:50%}
 #account svg,.more svg{width:15px}
 #account{background:#352c4d;color:#ddcaff;border-radius:20px;padding:7px 14px;flex:none;gap:6px}
@@ -78,7 +78,7 @@ article,.card{position:relative;min-width:0}
 .schedule .panel{padding:4px 19px}
 .event{width:100%;text-align:left;gap:14px;justify-content:start;padding:13px 0}
 .event+.event,.episode{border-top:1px solid var(--edge)}
-.event .art{width:44px;flex:none;border-radius:7px}
+
 .event span,.event strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .event time{margin-left:auto;color:var(--accent);font-size:14px;flex:none}
 .line .actions{margin:0}
@@ -87,7 +87,7 @@ article,.card{position:relative;min-width:0}
 .import input{width:225px;background:var(--bg)}
 .back{margin-bottom:18px;color:var(--soft)}
 .intro{grid-template-columns:190px minmax(0,1fr);gap:30px}
-.intro .art{align-self:start}
+
 .witch{background:linear-gradient(90deg,#1b172dfc 20%,#171127ea 48%,#170e2744),url(moon.png) center/cover}
 .witch p{color:white;max-width:450px}
 .intro h1{font-size:30px}
@@ -113,7 +113,7 @@ form button{flex:none}
 @media(max-width:1150px){
 :root{--rail:174px}.rail{padding-inline:10px}.grid{grid-template-columns:repeat(4,1fr)}
 .dashboard{gap:18px;grid-template-columns:1.6fr 1fr}.tiles{gap:12px}
-.event{gap:8px;padding:10px 0}.event .art{width:34px}
+.event{gap:8px;padding:10px 0}
 .columns{grid-template-columns:1fr}.metrics strong{font-size:16px}
 }
 @media(max-width:950px){
@@ -121,7 +121,7 @@ form button{flex:none}
 .logo,h5,nav button:nth-child(n+6),.switch,kbd{display:none}
 nav{display:flex}nav button{flex-direction:column;font-size:12px;padding:5px 0;gap:4px;margin:0}
 .selected{background:none}.shell{margin:0;padding-bottom:100px}
-.dashboard{display:block}.event .art{width:40px}
+.dashboard{display:block}
 }
 @media(max-width:700px){
 header{height:70px;gap:10px}header h2,h2{font-size:18px}
@@ -140,7 +140,7 @@ header h2{white-space:nowrap}
 .tiles{display:flex;overflow:auto;padding-bottom:6px}.tiles article{flex:0 0 42%}
 .line{margin:20px 0 12px;flex-wrap:wrap}.card h3{font-size:15px}
 .panel,.import{padding:15px}.import input{width:100%}
-.intro{display:block}.intro .art{float:left;width:80px;margin:0 14px 10px 0}
+.intro{display:block}
 .intro h1{font-size:21px}.intro b{display:block}.intro h3{clear:both}
 .metrics{grid-template-columns:repeat(3,1fr);gap:12px}.metrics div:last-child{grid-column:span 2}.metrics strong{font-size:14px}
 .episode{grid-template-columns:58px 1fr 80px;font-size:13px}.episode time{grid-column:2}.episode button{grid-area:1/3/3/4;padding:0;font-size:13px;gap:3px}

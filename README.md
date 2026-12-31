@@ -6,7 +6,7 @@
 
 查一部番，记下看到哪一集，等下一话放送。
 
-[界面预览](#界面预览) · [功能](#功能) · [快速部署](#快速部署) · [本地开发](#本地开发) · [项目文档](#项目文档)
+[界面预览](#界面预览) · [功能](#功能) · [飞牛 NAS 部署指南](deploy/飞牛NAS部署指南.md) · [快速部署](#快速部署) · [本地开发](#本地开发) · [项目文档](#项目文档)
 
 </div>
 
@@ -16,15 +16,15 @@
 
 ## 界面预览
 
-![星轨桌面端设计预览，展示追番首页、当季新番和个人番单导航](night/desktop.jpg)
+![星轨桌面端设计预览，展示追番首页、当季新番和个人番单导航](docs/preview/desktop.jpg)
 
 <details>
 <summary>查看番剧详情与手机端设计</summary>
 
-![番剧详情页设计，展示简介、放送信息与分集进度](night/details.jpg)
+![番剧详情页设计，展示简介、放送信息与分集进度](docs/preview/details.jpg)
 
 <p align="center">
-  <img src="night/mobile.jpg" alt="星轨手机端首页设计" width="320">
+  <img src="docs/preview/mobile.jpg" alt="星轨手机端首页设计" width="320">
 </p>
 
 </details>
@@ -51,6 +51,8 @@
 - **海报**进入可视区域后才请求。首次成功获取后存入私有 RustFS 桶，首页、番单和详情页共享同一份缓存。
 
 ## 快速部署
+
+第一次在飞牛上安装，请按[飞牛 NAS 部署指南](deploy/飞牛NAS部署指南.md)操作。已有离线镜像可以跳过构建。下文适用于在同一台机器上构建和启动。
 
 星轨使用一套 Docker Compose 管理三个应用容器。Web 托管 Vue 前端并代理 API，API 与 Worker 使用同一个后端镜像。只需对外发布 Web 端口。
 
@@ -130,7 +132,7 @@ cd server && bash mvnw spring-boot:run -Dspring-boot.run.profiles=worker
 cd web && npm ci && npm run dev
 ```
 
-默认开发地址为 [http://127.0.0.1:15173](http://127.0.0.1:15173)。每个后端进程只启用一个角色。根目录、`night/` 和 `cinema/` 中的静态 HTML 是早期原型，实际前端源码位于 [web/src](web/src)。
+默认开发地址为 [http://127.0.0.1:15173](http://127.0.0.1:15173)。每个后端进程只启用一个角色。前端源码位于 [web/src](web/src)。
 
 ## 项目文档
 
